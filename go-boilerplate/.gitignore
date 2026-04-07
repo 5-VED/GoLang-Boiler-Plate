@@ -1,0 +1,29 @@
+# Binaries
+bin/
+*.exe
+*.out
+
+# Environment
+.env
+.env.local
+
+# Vendor
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated
+docs/
+coverage.out
+coverage.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Air (live reload)
+tmp/
